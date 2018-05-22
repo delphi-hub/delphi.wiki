@@ -9,8 +9,8 @@ We use a custom set of ScalaStyle rules in each code repository at `project/scal
 If you use IntelliJ to develop for Delphi it automatically integrates into your IDE. 
 You can start local inspections by running _Analyze -> Inspect Code ..._.
 
-Code quality checks are executed automatically on every branch and every pull request.
-They are part of the status checks for a pull request, so you immediately see if your pull request introduced new issues and can resolve them. 
+Code quality checks are executed automatically on every branch and every pull request using [Codacy](https://www.codacy.com).
+The checks are part of the status checks for a pull request, so you immediately see if your pull request introduced new issues and can resolve them. 
 
 If you are curious on the current state or if you want to improve the code base, have a look:
 
