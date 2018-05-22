@@ -1,3 +1,11 @@
+Thank you for considering contributing to Delphi!
+
+A first good stop might be our [Code of Conduct](../../blob/master/CODE_OF_CONDUCT.md) and our [Contribution Guide](../../blob/master/CONTRIBUTING.md).
+Also be sure that you agree with our [License](../../blob/master/LICENSE) before contributing code.
+
+To easy development, we have already set up a number of services. 
+We are very grateful to the companies that provide these services free-of-charge for open source projects. Thanks all of you! You're awesome!
+ 
 ## Continuous Integration
 
 We use Travis CI for continuous integration: [https://travis-ci.org/delphi-hub/](https://travis-ci.org/delphi-hub/).
